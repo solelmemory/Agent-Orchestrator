@@ -14,7 +14,7 @@
 
 ## Provider 与 MCP Endpoint
 
-`LlmProvider` 提供 `generatePlan`、`generateCodingProposal`、`generateReview`。默认 `LocalMockLlmProvider`。`ExternalMcpLlmProvider` 只读取 endpoint/model/timeout 与环境变量 `AGENT_LLM_API_KEY`，不保存、不记录密钥；无 endpoint 或调用失败时由 Gateway 回退到本地 Mock。
+`LlmProvider` 提供 `generatePlan`、`generateCodingProposal`、`generateReview`。默认 `LocalMockLlmProvider`。`ExternalMcpLlmProvider` 使用 endpoint/model/timeout 与 `AGENT_MCP_API_KEY` 环境变量的受控配置，但当前仍为占位，尚未启用真实网络调用。
 
 MCP Endpoint 未来只接受脱敏的 `capability`、`prompt` 和只读上下文，返回建议文本；不会暴露文件写入、Shell、SQL、Git push 或部署工具。
 
