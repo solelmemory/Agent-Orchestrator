@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: agent-orchestrator-api
+  datasource:
+    url: jdbc:h2:mem:orchestrator;MODE=MySQL;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  h2:
+    console:
+      enabled: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+server:
+  port: 8081
+agent:
+  llm:
+    enabled: false
+    provider: local-mock
+    endpoint:
+    model:
+    timeout-seconds: 60
+    api-key-env: AGENT_MCP_API_KEY
+  test:
+    backend-enabled: true
+    frontend-enabled: true
+    backend-compile-command: mvn compile
+    backend-test-command: mvn test
+    frontend-build-command: npm run build

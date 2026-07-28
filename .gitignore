@@ -1,0 +1,31 @@
+# IDE
+.idea/
+*.iml
+
+# frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+
+# backend
+backend/target/
+backend/*.log
+backend/logs/
+backend/.env
+backend/.env.*
+*.log
+
+# agent artifacts
+agent-artifacts/*
+!agent-artifacts/.gitkeep
+
+# system
+.DS_Store
+Thumbs.db
+
+# misc
+*.tmp
+*.bak
+backend/.m2/

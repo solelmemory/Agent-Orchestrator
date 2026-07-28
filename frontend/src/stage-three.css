@@ -1,0 +1,9 @@
+.execution-detail { margin-top: 18px; }
+.detail-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; margin-top: 16px; }
+.detail-grid h4 { margin: 0 0 10px; font-size: 13px; color: #46536d; }
+.summary-row { display: flex; gap: 9px; align-items: center; padding: 7px 0; font-size: 12px; color: #66728b; }
+.artifact-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+.artifact-links a { color: #426ee8; font-size: 12px; text-decoration: none; background: #eff4ff; padding: 6px 8px; border-radius: 6px; }
+.artifact-links span { font-size: 12px; color: #98a2b4; }
+.task-card.selected { outline: 2px solid #7695ff; }
+@media (max-width: 720px) { .detail-grid { grid-template-columns: 1fr; } .run-row { grid-template-columns: 88px 50px 1fr; } .run-row small { display: none; } }
